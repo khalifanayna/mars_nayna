@@ -1,4 +1,3 @@
-
 package com.example.mars_nayna
 
 import android.os.Bundle
@@ -10,6 +9,7 @@ import androidx.fragment.app.Fragment
 import com.example.mars_nayna.Home.HomeFragment
 import com.example.mars_nayna.Message.MessageFragment
 import com.example.mars_nayna.More.MoreFragment
+import com.example.mars_nayna.Note.NoteFragment
 import com.example.mars_nayna.databinding.ActivityBaseBinding
 
 class BaseActivity : AppCompatActivity() {
@@ -53,6 +53,11 @@ class BaseActivity : AppCompatActivity() {
 
                 R.id.more -> {
                     replaceFragment(MoreFragment())
+                    true
+                }
+
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
                     true
                 }
 
