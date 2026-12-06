@@ -26,6 +26,7 @@
 
     <!-- ISI SEMUA KONTEN -->
     <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:fillViewport="true"
@@ -52,7 +53,7 @@
                 android:id="@+id/btnToFourth"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="132dp"
+                android:layout_marginTop="96dp"
                 android:backgroundTint="#DB1F11"
                 android:text="Pertemuan 4"
                 app:layout_constraintEnd_toStartOf="@+id/btnToFifth"
@@ -83,6 +84,7 @@
                 app:layout_constraintStart_toStartOf="@+id/btnToFourth"
                 app:layout_constraintTop_toBottomOf="@+id/btnToFourth" />
 
+            <!-- Baris Tombol 3: Logout & Pertemuan 11 -->
             <Button
                 android:id="@+id/btnToTenth"
                 android:layout_width="wrap_content"
@@ -93,7 +95,6 @@
                 app:layout_constraintStart_toStartOf="@+id/btnToFifth"
                 app:layout_constraintTop_toTopOf="@+id/btnToSixth" />
 
-            <!-- Baris Tombol 3: Logout & Pertemuan 11 -->
             <Button
                 android:id="@+id/btnLogout"
                 android:layout_width="wrap_content"
@@ -105,6 +106,8 @@
                 app:layout_constraintStart_toStartOf="@+id/btnToSixth"
                 app:layout_constraintTop_toBottomOf="@+id/btnToSixth" />
 
+            <!-- Cat Fact & Refresh -->
+
             <Button
                 android:id="@+id/btnToEleventh"
                 android:layout_width="wrap_content"
@@ -112,22 +115,23 @@
                 android:backgroundTint="#3F51B5"
                 android:text="Pertemuan 11"
                 app:layout_constraintEnd_toEndOf="@+id/btnToTenth"
+                app:layout_constraintHorizontal_bias="0.0"
                 app:layout_constraintStart_toStartOf="@+id/btnToTenth"
                 app:layout_constraintTop_toTopOf="@+id/btnLogout" />
 
-            <!-- Cat Fact & Refresh -->
             <TextView
                 android:id="@+id/tvCatFact"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
-                android:layout_marginTop="32dp"
+                android:layout_marginTop="60dp"
                 android:layout_marginEnd="16dp"
                 android:gravity="center"
                 android:text="Loading cat fact..."
                 android:textAlignment="center"
                 android:textSize="18sp"
                 app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/btnToEleventh" />
 
@@ -155,6 +159,18 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/btnRefresh"
                 app:layout_constraintVertical_bias="0.0" />
+
+            <Button
+                android:id="@+id/btnToThirteenth"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="48dp"
+                android:backgroundTint="#3F51B5"
+                android:text="Pertemuan 13"
+                app:layout_constraintEnd_toEndOf="@+id/btnToEleventh"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/btnToEleventh"
+                app:layout_constraintTop_toTopOf="@+id/btnLogout" />
 
         </androidx.constraintlayout.widget.ConstraintLayout>
 

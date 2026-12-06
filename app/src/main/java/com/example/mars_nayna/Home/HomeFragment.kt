@@ -17,6 +17,7 @@ import com.example.mars_nayna.Data.Api.CatFactApiClient
 import com.example.mars_nayna.Data.Api.PhotoApiClient
 import com.example.mars_nayna.Home.Pertemuan_10.TenthActivity
 import com.example.mars_nayna.Home.Pertemuan_11.EleventhActivity
+import com.example.mars_nayna.Home.Pertemuan_13.ThirteenthActivity
 import com.example.mars_nayna.Home.Pertemuan_4.FourthActivity
 import com.example.mars_nayna.Home.Pertemuan_5.FifthActivity
 import com.example.mars_nayna.Home.Pertemuan_6.SixthActivity
@@ -70,6 +71,10 @@ class HomeFragment : Fragment() {
         }
         binding.btnToEleventh.setOnClickListener {
             val intent = Intent(requireContext(), EleventhActivity::class.java)
+            startActivity(intent)
+        }
+        binding.btnToThirteenth.setOnClickListener {
+            val intent = Intent(requireContext(), ThirteenthActivity::class.java)
             startActivity(intent)
         }
 
